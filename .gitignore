@@ -1,6 +1,34 @@
+
+# Entorno virtual
 .venv/
+venv/
+
+# Archivos temporales de Python
 __pycache__/
 *.pyc
+*.pyo
+
+# Configuraciones privadas
+.env
 .vscode/
+
+# Resultados de YOLO
 runs/
-yolo11n.pt
+
+# Copias de seguridad
+main_*.py
+prueba_*.py
+
+# Modelos de respaldo
+Modelos/best_clasificacion.pt
+
+# Archivos comprimidos
+*.zip
+*.rar
+
+# Archivos temporales
+*.log
+
+# Modelos descargables de CLIP
+weights/
+ViT-B-32.pt
